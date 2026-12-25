@@ -4,6 +4,8 @@
 
 Official PyTorch implementation of **DRC-Mamba** for infrared small target detection (IRSTD).
 
+**Paper:** [Infrared Physics & Technology, Volume 162 (2027), Article 107092](https://doi.org/10.1016/j.infrared.2026.107092)
+
 DRC-Mamba follows a deferred-decision strategy for weak-target detection in complex infrared scenes. Instead of immediately suppressing locally ambiguous responses, the network first constructs complementary response descriptions and preserves plausible target candidates. Long-range structural context is then introduced through multi-path Mamba reasoning, followed by response-conditioned decoding for final target reconstruction and interference suppression.
 
 ## Results
@@ -184,11 +186,14 @@ A predicted component is matched to a ground-truth target when the centroid dist
 If you find this work useful in your research, please cite:
 
 ```bibtex
-@misc{zhang2026drcmamba,
-  title  = {Decomposition-Guided Response-Conditioning Mamba with Deferred Decision for Infrared Small Target Detection},
-  author = {Zhang, Tongliga and Sun, Yingjie and Huang, Shize and Li, Hongjie and Zheng, Yitao and Zhang, Ping},
-  year   = {2026},
-  note   = {Manuscript submitted to Infrared Physics & Technology},
-  url    = {https://github.com/hhansan27-dotcom/DRC-Mamba}
+@article{zhang2026drcmamba,
+  title   = {Decomposition-guided response-conditioning Mamba with deferred decision for infrared small target detection},
+  author  = {Zhang, Tongliga and Sun, Yingjie and Huang, Shize and Li, Hongjie and Zheng, Yitao and Zhang, Ping},
+  journal = {Infrared Physics \& Technology},
+  volume  = {162},
+  pages   = {107092},
+  year    = {2027},
+  doi     = {10.1016/j.infrared.2026.107092},
+  url     = {https://doi.org/10.1016/j.infrared.2026.107092}
 }
 ```
